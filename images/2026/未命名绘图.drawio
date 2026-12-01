@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="2">
+<mxfile host="app.diagrams.net" pages="3">
   <diagram name="第 1 页" id="-GdLOXOo1fjfLDoQEq4o">
     <mxGraphModel dx="1423" dy="827" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
@@ -7,8 +7,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="Q3FaeAJRbUA4iMhPdz4o" name="第 2 页">
-    <mxGraphModel dx="2391" dy="747" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="1">
+  <diagram id="Q3FaeAJRbUA4iMhPdz4o" name="内存管理篇">
+    <mxGraphModel dx="2391" dy="827" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -46,9 +46,17 @@
         <mxCell id="AFgeYqGNjUBifrXszc-j-8" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="TLB" vertex="1">
           <mxGeometry height="60" width="120" x="-40" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="AFgeYqGNjUBifrXszc-j-12" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;MMU&lt;/h1&gt;&lt;p&gt;用于地址转换和访问TLB表缓存&lt;br&gt;&lt;br&gt;其中地址转换的映射方式有以下两种：&lt;br&gt;- 分段&lt;br&gt;- 分页&lt;/p&gt;" vertex="1">
-          <mxGeometry height="145" width="170" x="350" y="207.5" as="geometry" />
+        <mxCell id="AFgeYqGNjUBifrXszc-j-12" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;MMU&lt;/h1&gt;&lt;p&gt;用于地址转换和访问TLB表缓存&lt;br&gt;&lt;br&gt;其中地址转换的映射方式有以下方式：&lt;br&gt;- 分段&lt;br&gt;- 分页&lt;/p&gt;&lt;p&gt;- 段式分页&lt;/p&gt;&lt;p&gt;都是为了提高内存的利用率，TLB是为了提高访问内存的效率&lt;/p&gt;" vertex="1">
+          <mxGeometry height="196.25" width="250" x="350" y="193.75" as="geometry" />
         </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rofDc7EdNqTHKLStOw_w" name="分段">
+    <mxGraphModel dx="1222" dy="827" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
       </root>
     </mxGraphModel>
   </diagram>
